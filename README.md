@@ -10,10 +10,10 @@ Proyek ini dirancang sebagai bahan ajar praktis bagi mahasiswa untuk memahami da
 ├── README.md                   # Dokumentasi utama repositori
 ├── requirements.txt            # Daftar pustaka Python yang dibutuhkan
 ├── wisata_nusantara.csv        # Dataset pariwisata Indonesia (unduh dari Kaggle)
-├── bab1_searching_agent.py     # Bab 1: Searching Agent (BFS & DFS)
-├── bab2_reasoning_agent.py     # Bab 2: Reasoning Agent (Knowledge-Based Agent / FOL)
-├── bab3_planning_agent.py      # Bab 3: Planning Agent (CSP & Partial Order Planning)
-└── bab4_learning_agent.py      # Bab 4: Learning Agent (ML & Q-Learning)
+├── bab_1_searching_agent_bfs_dfs.py     # Bab 1: Searching Agent (BFS & DFS)
+├── bab_2_reasoning_agent_knowledge_based_agent.py     # Bab 2: Reasoning Agent (Knowledge-Based Agent / FOL)
+├── bab_3_planning_agent_csp_pop.py      # Bab 3: Planning Agent (CSP & Partial Order Planning)
+└── bab_4_learning_agent_ml_q_learning.py      # Bab 4: Learning Agent (ML & Q-Learning)
 ```
 
 ## Persiapan Dataset
