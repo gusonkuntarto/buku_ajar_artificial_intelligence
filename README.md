@@ -1,4 +1,3 @@
-[readme_dokumentasi_github.md](https://github.com/user-attachments/files/35980773/readme_dokumentasi_github.md)
 # Buku Ajar Artificial Intelligence dengan Python
 
 Repositori ini berisi implementasi kode sumber Python untuk **Buku Ajar Artificial Intelligence dengan Python: Implementasi Algoritma Agen Cerdas Berbasis Dataset Pariwisata Indonesia**.
